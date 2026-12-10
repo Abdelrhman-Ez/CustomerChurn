@@ -1,0 +1,22 @@
+{
+  "train_accuracy": 82.91,
+  "accuracy": 80.55,
+  "precision": 63.8,
+  "recall": 61.4,
+  "f1": 62.6,
+  "roc_auc": 0.854,
+  "confusion_matrix": [
+    [
+      906,
+      130
+    ],
+    [
+      144,
+      229
+    ]
+  ],
+  "n_train": 5634,
+  "n_test": 1409,
+  "selected_model": "XGBClassifier",
+  "preprocessing": "Notebook LabelEncoder + get_dummies + SMOTE"
+}

@@ -1,0 +1,9 @@
+﻿item,value
+rows,7043
+columns,21
+duplicate_rows,0
+missing_cells,0
+training_rows,5634
+testing_rows,1409
+training_features,18
+encoded_features,40
